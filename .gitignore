@@ -1,0 +1,17 @@
+2048
+2048.exe
+*.o
+*.dSYM/
+.DS_Store
+
+*.dat
+assets/music/
+
+venv
+__pycache__/
+*.pth
+*.tmp
+rl_progress.txt
+rl_replay.txt
+rl_log.txt
+rl_stop
